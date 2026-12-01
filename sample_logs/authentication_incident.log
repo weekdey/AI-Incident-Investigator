@@ -1,0 +1,7 @@
+2026-11-30 09:15:01 INFO Authentication service started
+2026-11-30 09:15:09 ERROR Authentication request failed
+2026-11-30 09:15:10 ERROR Token validation failed
+2026-11-30 09:15:12 WARN Authentication retry attempt=1
+2026-11-30 09:15:14 ERROR Authentication request failed
+2026-11-30 09:15:17 ERROR Token validation failed
+2026-11-30 09:15:20 WARN Multiple authentication failures detected

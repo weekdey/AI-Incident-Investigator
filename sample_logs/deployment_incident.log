@@ -1,0 +1,6 @@
+2026-11-30 13:40:01 INFO Deployment release=v2.4.0 started
+2026-11-30 13:40:20 ERROR Missing environment variable PAYMENT_API_KEY
+2026-11-30 13:40:25 ERROR Deployment failed during application startup
+2026-11-30 13:40:28 ERROR Production health check failed
+2026-11-30 13:40:30 WARN rollback initiated to release=v2.3.9
+2026-11-30 13:40:45 WARN Application health remains degraded

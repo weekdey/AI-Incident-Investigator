@@ -1,0 +1,4 @@
+2026-11-30 12:01:00 INFO Production deployment started release=2.4.1
+2026-11-30 12:01:05 ERROR Missing environment variable PAYMENT_API_KEY
+2026-11-30 12:01:08 ERROR Deployment failed during startup validation
+2026-11-30 12:01:11 WARN rollback initiated

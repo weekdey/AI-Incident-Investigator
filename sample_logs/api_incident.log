@@ -1,0 +1,7 @@
+2026-11-30 12:05:01 INFO API service started
+2026-11-30 12:05:09 ERROR HTTP 500 Internal Server Error
+2026-11-30 12:05:12 ERROR API request failed
+2026-11-30 12:05:15 WARN API response time exceeded threshold
+2026-11-30 12:05:18 ERROR HTTP 500 Internal Server Error
+2026-11-30 12:05:21 ERROR API request failed
+2026-11-30 12:05:25 WARN Service dependency unavailable

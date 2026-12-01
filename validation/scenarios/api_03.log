@@ -1,0 +1,4 @@
+2026-11-30 11:28:00 INFO Payments API request
+2026-11-30 11:28:02 ERROR HTTP 500 returned by payment handler
+2026-11-30 11:28:05 WARN response time exceeded threshold
+2026-11-30 11:28:08 ERROR HTTP 500 returned by payment handler

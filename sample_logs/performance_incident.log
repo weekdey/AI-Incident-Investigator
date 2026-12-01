@@ -1,0 +1,8 @@
+2026-11-30 11:20:01 INFO Application service started
+2026-11-30 11:20:12 WARN CPU usage reached 91 percent
+2026-11-30 11:20:14 WARN Memory usage reached 88 percent
+2026-11-30 11:20:16 WARN Service response time exceeded threshold
+2026-11-30 11:20:19 ERROR Request timeout
+2026-11-30 11:20:22 WARN CPU usage reached 96 percent
+2026-11-30 11:20:25 ERROR Request timeout
+2026-11-30 11:20:28 WARN Service response time exceeded threshold

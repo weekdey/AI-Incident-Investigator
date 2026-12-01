@@ -1,0 +1,4 @@
+2026-11-30 10:01:00 INFO Dashboard request received
+2026-11-30 10:01:03 WARN CPU usage reached 94 percent
+2026-11-30 10:01:06 WARN Memory usage reached 89 percent
+2026-11-30 10:01:09 ERROR Request timeout on dashboard

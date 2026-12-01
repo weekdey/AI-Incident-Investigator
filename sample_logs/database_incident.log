@@ -1,0 +1,9 @@
+2026-11-30 08:02:01 INFO Authentication service started
+2026-11-30 08:02:11 ERROR Database connection timeout
+2026-11-30 08:02:12 WARN Database retry attempt=1
+2026-11-30 08:02:15 ERROR Database connection timeout
+2026-11-30 08:02:16 WARN Database retry attempt=2
+2026-11-30 08:02:19 ERROR Database connection timeout
+2026-11-30 08:02:20 ERROR Authentication request failed
+2026-11-30 08:02:24 ERROR Authentication request failed
+2026-11-30 08:02:30 WARN Service response time exceeded threshold

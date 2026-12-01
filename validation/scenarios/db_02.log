@@ -1,0 +1,5 @@
+2026-11-30 08:12:00 INFO Inventory API healthy
+2026-11-30 08:12:06 ERROR database unreachable from inventory worker
+2026-11-30 08:12:08 WARN connection retry 1
+2026-11-30 08:12:11 ERROR database unreachable from inventory worker
+2026-11-30 08:12:14 WARN response time exceeded threshold

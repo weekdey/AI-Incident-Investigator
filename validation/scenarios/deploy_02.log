@@ -1,0 +1,4 @@
+2026-11-30 12:14:00 INFO Release deployed to production
+2026-11-30 12:14:05 ERROR health check failed for web service
+2026-11-30 12:14:08 ERROR health check failed for worker service
+2026-11-30 12:14:11 WARN rollback initiated after failed health checks

@@ -1,0 +1,5 @@
+2026-11-30 10:28:00 INFO Worker pool healthy
+2026-11-30 10:28:04 WARN Memory usage reached 93 percent
+2026-11-30 10:28:07 WARN CPU usage reached 97 percent
+2026-11-30 10:28:10 ERROR Request timeout
+2026-11-30 10:28:12 ERROR Request timeout

@@ -1,0 +1,5 @@
+2026-11-30 08:01:00 INFO Checkout service starting
+2026-11-30 08:01:03 ERROR Database connection timeout while loading customer profile
+2026-11-30 08:01:04 WARN retry scheduled
+2026-11-30 08:01:07 ERROR Database connection timeout on orders query
+2026-11-30 08:01:10 ERROR Authentication request failed after dependency timeout

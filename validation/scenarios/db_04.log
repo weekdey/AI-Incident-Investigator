@@ -1,0 +1,5 @@
+2026-11-30 08:40:00 INFO Reporting job launched
+2026-11-30 08:40:05 WARN slow dependency detected
+2026-11-30 08:40:07 ERROR database unreachable during report query
+2026-11-30 08:40:10 ERROR Request timeout
+2026-11-30 08:40:13 WARN retry scheduled

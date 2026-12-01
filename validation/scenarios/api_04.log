@@ -1,0 +1,5 @@
+2026-11-30 11:41:00 INFO Catalog API request
+2026-11-30 11:41:03 ERROR API request failed endpoint=/catalog
+2026-11-30 11:41:06 ERROR Service dependency unavailable
+2026-11-30 11:41:09 ERROR API request failed endpoint=/catalog
+2026-11-30 11:41:12 WARN downstream service unstable

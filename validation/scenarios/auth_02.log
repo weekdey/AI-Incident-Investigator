@@ -1,0 +1,4 @@
+2026-11-30 09:12:00 INFO SSO request received
+2026-11-30 09:12:02 ERROR Authentication request failed for SSO callback
+2026-11-30 09:12:04 WARN retrying authentication
+2026-11-30 09:12:06 ERROR Authentication request failed for SSO callback

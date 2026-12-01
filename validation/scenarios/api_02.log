@@ -1,0 +1,4 @@
+2026-11-30 11:14:00 INFO Customer API online
+2026-11-30 11:14:03 ERROR Service dependency unavailable
+2026-11-30 11:14:05 ERROR API request failed endpoint=/customers
+2026-11-30 11:14:08 WARN dependency health degraded
